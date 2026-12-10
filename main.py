@@ -127,10 +127,6 @@ joblib.dump(model,"diabetes_model.pkl")
 joblib.dump(imputer,"diabetes_imputer.pkl")
 print("\nMODEL AND IMPUTER SAVED")
 
-# NEW DATA AFTER LOADING MODEL AND IMPUTER
-
-
-
 loaded_model = joblib.load("diabetes_model.pkl")
 loaded_imputer = joblib.load("diabetes_imputer.pkl")
 
